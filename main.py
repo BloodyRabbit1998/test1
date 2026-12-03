@@ -1,10 +1,12 @@
-meme_dict = {
-            "КРИНЖ": "Что-то очень странное или стыдное",
-            "ЛОЛ": "Что-то очень смешное",
-            "ТИЛЬТ": "Злой и усталый от неудач"
-            }
-word = input("Введите непонятное слово (большими буквами!): ").upper()
-if word in meme_dict.keys():
-    print(meme_dict[word])
-else:
-    print("Такого слова у нас еще нет")
+import random
+
+alfabet="+-/*!&$#?=@abcdefghijklnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ1234567890"
+
+n = int(input("Введите длину пароля: "))
+password=''
+
+for i in range(n):
+    password+=random.choice(alfabet)
+
+print("Ваш пароль:", password)
+
